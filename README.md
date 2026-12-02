@@ -2,7 +2,7 @@
 
 Панель для Adobe After Effects с инструментами монтажа, библиотекой кривых и текстовыми эффектами EntsFX.
 
-**[Скачать полное расширение для Windows](https://github.com/enfantsik/ents-tools-releases/releases/latest/download/Ents-Tools.zip)** · [Что нового в 1.1.0](https://github.com/enfantsik/ents-tools-releases/releases/tag/v1.1.0)
+**[Скачать полное расширение для Windows](https://github.com/enfantsik/ents-tools-releases/releases/latest/download/Ents-Tools.zip)** · [Что нового в актуальной версии](https://github.com/enfantsik/ents-tools-releases/releases/latest)
 
 ## Установка
 
